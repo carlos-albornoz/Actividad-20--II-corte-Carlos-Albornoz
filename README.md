@@ -21,8 +21,6 @@
 
 ## Estructura del Repositorio (Scripts SQL)
 
-Todos los scripts siguen estrictamente la metodología vista en clase (`CREATE DATABASE`, `USE`, creación e inserción en orden **Padre -> Hija**, declaración explícita de `CONSTRAINT ... FOREIGN KEY`, remodelación con `ALTER TABLE` antes de insertar, y registro de auditoría):
-
 1. [01_ferreteria_0359.sql](scripts/01_ferreteria_0359.sql) — Ferretería: Proveedores (1) y Productos (N)
 2. [02_tienda_ropa_0359.sql](scripts/02_tienda_ropa_0359.sql) — Tienda de Ropa: Vendedores (1) y Ventas (N)
 3. [03_electrodomesticos_0359.sql](scripts/03_electrodomesticos_0359.sql) — Tienda de Electrodomésticos: Clientes (1) y Facturas (N)
